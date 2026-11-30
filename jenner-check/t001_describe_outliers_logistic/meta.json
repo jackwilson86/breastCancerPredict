@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_describe_outliers_logistic",
+  "source_file": "BIA652_FinalProject.sas",
+  "source_blob_sha": "3afb353fa7b89feb5e97dbe40a86fea0a8a53480",
+  "source_commit": "9bb782adac15153b3dc8ebac15f8f8ebc6276d70",
+  "notes": "Wisconsin breast-cancer analysis, lines 1-41: PROC FREQ/MEANS/SGPLOT, outlier removal, full-model PROC LOGISTIC. Work.wisc is supplied by autoexec.sas as a 100-row made-up sample with the same columns."
+}

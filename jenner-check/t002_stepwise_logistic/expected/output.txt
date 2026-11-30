@@ -1,0 +1,409 @@
+                                                   The Jenner System               03:27 Monday, November 30, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                           diagnosis    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           B                   60     60.00           60        60.00
+                           M                   40     40.00          100       100.00
+
+                                                   The Jenner System               03:27 Monday, November 30, 2026     2
+
+                                                  The MEANS Procedure
+
+          Variable                     N              Mean         Std Dev           Minimum           Maximum
+          ----------------------------------------------------------------------------------------------------
+          id                         100    900049.5000000      29.0114920    900000.0000000    900099.0000000
+          radius_mean                100        14.0563500       3.0489078         6.1985000        21.4670000
+          texture_mean               100        19.6291030       4.2676977         9.4293000        29.0240000
+          perimeter_mean             100        90.4611800      18.7159037        32.3250000       148.6400000
+          area_mean                  100       678.7820000     231.8461881       157.9100000      1338.4000000
+          smoothness_mean            100         0.1006450       0.0107970         0.0748640         0.1258600
+          compactness_mean           100         0.1067359       0.0384517         0.0050000         0.2002300
+          concavity_mean             100         0.0921915       0.0515791         0.0045000         0.2650200
+          concave_points_mean        100         0.0528325       0.0252970         0.0025000         0.1155000
+          symmetry_mean              100         0.1836426       0.0195123         0.1347700         0.2302100
+          fractal_dimension_mean     100         0.0637264       0.0057356         0.0510720         0.0782220
+          radius_se                  100         1.4071136       0.3095760         0.6392200         2.1081000
+          texture_se                 100         1.8875694       0.3930265         0.9903400         3.1665000
+          perimeter_se               100         8.9639930       2.0067621         2.5610000        13.5970000
+          area_se                    100        78.1465300      70.0110829        20.0000000       542.2000000
+          smoothness_se              100         0.0099249       0.0009097         0.0069786         0.0116400
+          compactness_se             100         0.0109451       0.0043332         0.0005000         0.0228280
+          concavity_se               100         0.0101290       0.0047178         0.0004500         0.0228530
+          concave_points_se          100         0.0048863       0.0026403         0.0002500         0.0112840
+          symmetry_se                100         0.0182862       0.0017625         0.0140260         0.0226010
+          fractal_dimension_se       100         0.0062623       0.0004953         0.0051123         0.0072852
+          radius_worst               100        18.5966850       3.9492344         9.1481000        31.6760000
+          texture_worst              100        25.5310300       5.4797811        11.0860000        38.1720000
+          perimeter_worst            100       119.5367000      26.4003175        65.7070000       181.3000000
+          area_worst                 100       867.6145500     359.7233217        74.8460000      1985.4000000
+          smoothness_worst           100         0.1309562       0.0132255         0.0925150         0.1666800
+          compactness_worst          100         0.1341205       0.0479655         0.0103780         0.2502400
+          concavity_worst            100         0.1246532       0.0702546         0.0058500         0.3037100
+          concave_points_worst       100         0.0727383       0.0378248         0.0032500         0.1524900
+          symmetry_worst             100         0.2375034       0.0285076         0.1694200         0.3039700
+          fractal_dimension_worst    100         0.0826275       0.0065363         0.0674430         0.0956780
+          diag_ind                   100         0.4000000       0.4923660         0.0000000         1.0000000
+          ----------------------------------------------------------------------------------------------------
+
+
+                                 again checking the basic stats after outliers removed                                 3
+                                                                                   03:27 Monday, November 30, 2026
+
+                                                  The MEANS Procedure
+
+          Variable                    N              Mean         Std Dev           Minimum           Maximum
+          ---------------------------------------------------------------------------------------------------
+          id                         98    900050.0714286      28.9792852    900000.0000000    900099.0000000
+          radius_mean                98        14.0417143       3.0727794         6.1985000        21.4670000
+          texture_mean               98        19.5573296       4.2203104         9.4293000        29.0240000
+          perimeter_mean             98        89.9265816      17.9437650        32.3250000       129.4100000
+          area_mean                  98       680.9720408     233.6194005       157.9100000      1338.4000000
+          smoothness_mean            98         0.1006797       0.0107138         0.0748640         0.1258600
+          compactness_mean           98         0.1070976       0.0387591         0.0050000         0.2002300
+          concavity_mean             98         0.0931294       0.0516708         0.0045000         0.2650200
+          concave_points_mean        98         0.0521627       0.0247407         0.0025000         0.1129100
+          symmetry_mean              98         0.1837819       0.0195054         0.1347700         0.2302100
+          fractal_dimension_mean     98         0.0638230       0.0057503         0.0510720         0.0782220
+          radius_se                  98         1.4035241       0.3108853         0.6392200         2.1081000
+          texture_se                 98         1.8911157       0.3902013         0.9903400         3.1665000
+          perimeter_se               98         9.0580500       1.8965381         4.2000000        13.5970000
+          area_se                    98        68.8454388      25.1214331        20.0000000       120.0000000
+          smoothness_se              98         0.0099132       0.0009120         0.0069786         0.0116400
+          compactness_se             98         0.0110236       0.0043079         0.0005000         0.0228280
+          concavity_se               98         0.0101808       0.0047313         0.0004500         0.0228530
+          concave_points_se          98         0.0048706       0.0026606         0.0002500         0.0112840
+          symmetry_se                98         0.0183246       0.0017261         0.0147110         0.0226010
+          fractal_dimension_se       98         0.0062679       0.0004985         0.0051123         0.0072852
+          radius_worst               98        18.6804133       3.9425481         9.1481000        31.6760000
+          texture_worst              98        25.4674694       5.4710534        11.0860000        38.1720000
+          perimeter_worst            98       119.9631939      26.0729422        73.3090000       181.3000000
+          area_worst                 98       862.9913776     361.8749180        74.8460000      1985.4000000
+          smoothness_worst           98         0.1311797       0.0132148         0.0925150         0.1666800
+          compactness_worst          98         0.1340260       0.0484424         0.0103780         0.2502400
+          concavity_worst            98         0.1243509       0.0706635         0.0058500         0.3037100
+          concave_points_worst       98         0.0739606       0.0371867         0.0032500         0.1524900
+          symmetry_worst             98         0.2372710       0.0286249         0.1694200         0.3039700
+          fractal_dimension_worst    98         0.0827438       0.0065293         0.0674430         0.0956780
+          diag_ind                   98         0.3979592       0.4919935         0.0000000         1.0000000
+          ---------------------------------------------------------------------------------------------------
+
+
+                                         Checking stepwise logistic regression     03:27 Monday, November 30, 2026     4
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.FINAL_BC   
+                                      Response Variable          diag_ind        
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        98
+                                         Number of Observations Used        98
+
+                                                    Response Profile            
+                                          Probability modeled is diag_ind='1'   
+
+                                        Ordered Value  diag_ind  Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      39
+                                                    2  0                      59
+
+                                               Step 0. Intercept entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                   -2 Log L = 131.746
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               48.1095        28      0.0104
+
+                                         Step 1. Effect symmetry_mean entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               133.746                   126.910
+                                  SC                136.331                   132.080
+                                  -2 Log L          131.746                   122.910
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      8.8363         1      0.0030
+                                   Score                 8.5358         1      0.0035
+                                   Wald                  7.9126         1      0.0049
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               43.4328        27      0.0236
+
+                                          Step 2. Effect radius_worst entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               133.746                   122.993
+                                  SC                136.331                   130.748
+                                  -2 Log L          131.746                   116.993
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     14.7535         2      0.0006
+                                   Score                13.7105         2      0.0011
+                                   Wald                 11.8933         2      0.0026
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               39.9752        26      0.0392
+
+                                          Step 3. Effect concavity_se entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               133.746                   119.240
+                                  SC                136.331                   129.580
+                                  -2 Log L          131.746                   111.240
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     20.5064         3      0.0001
+                                   Score                18.4855         3      0.0003
+                                   Wald                 15.6489         3      0.0013
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               35.4818        25      0.0798
+
+                                       Step 4. Effect concave_points_se entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               133.746                   115.355
+                                  SC                136.331                   128.279
+                                  -2 Log L          131.746                   105.355
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     26.3919         4      <.0001
+                                   Score                22.6936         4      0.0001
+                                   Wald                 17.7029         4      0.0014
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               31.7327        24      0.1338
+
+                                         Step 5. Effect texture_worst entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               133.746                   112.739
+                                  SC                136.331                   128.249
+                                  -2 Log L          131.746                   100.739
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     31.0073         5      <.0001
+                                   Score                26.2521         5      <.0001
+                                   Wald                 19.5951         5      0.0015
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               29.7721        23      0.1561
+
+                                           Step 6. Effect texture_se entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               133.746                   109.933
+                                  SC                136.331                   128.028
+                                  -2 Log L          131.746                    95.933
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     35.8129         6      <.0001
+                                   Score                29.4765         6      <.0001
+                                   Wald                 21.4762         6      0.0015
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               24.9239        22      0.3007
+
+                NOTE: No (additional) effects met the 0.05 significance level for entry into the model.
+
+                                             Summary of Stepwise Selection                                      
+
+                           Effect
+           Step  Entered            Removed         DF  Number In  Score Chi-Square  Wald Chi-Square  Pr > ChiSq
+       --------  -----------------  --------  --------  ---------  ----------------  ---------------  ----------
+              1  symmetry_mean                       1          1            8.5358                       0.0035
+              2  radius_worst                        1          2            5.7397                       0.0166
+              3  concavity_se                        1          3            5.7582                       0.0164
+              4  concave_points_se                   1          4            5.6943                       0.0170
+              5  texture_worst                       1          5            4.4630                       0.0346
+              6  texture_se                          1          6            4.7963                       0.0285
+
+                                                   Variables Selected
+
+                                                   Variable         
+                                                   -----------------
+                                                   symmetry_mean    
+                                                   radius_worst     
+                                                   concavity_se     
+                                                   concave_points_se
+                                                   texture_worst    
+                                                   texture_se       
+
+                                        Analysis of Maximum Likelihood Estimates                     
+
+                   Parameter                DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                   -----------------  --------  --------  --------------  ---------------  ----------
+                   Intercept                 1  -20.8794          4.6596          20.0792      <.0001
+                   symmetry_mean             1   44.2188         14.6577           9.1009      0.0026
+                   texture_se                1    1.3869          0.6501           4.5521      0.0329
+                   concavity_se              1     149.3         57.6421           6.7113      0.0096
+                   concave_points_se         1     257.3           103.7           6.1565      0.0131
+                   radius_worst              1    0.2005          0.0747           7.2073      0.0073
+                   texture_worst             1    0.1157          0.0512           5.0959      0.0240
+
+                                                 Odds Ratio Estimates                     
+
+                                                                95% Wald Confidence Limits
+                             Effect             Point Estimate                            
+                             -----------------  --------------  ------------  ------------
+                             symmetry_mean            >999.999      >999.999      >999.999
+                             texture_se                  4.003         1.119        14.311
+                             concavity_se             >999.999      >999.999      >999.999
+                             concave_points_se        >999.999      >999.999      >999.999
+                             radius_worst                1.222         1.056         1.415
+                             texture_worst               1.123         1.015         1.241
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      82.9  Somers' D     0.658
+                             Percent Discordant      17.1  Gamma         0.658
+                             Percent Tied             0.0  Tau-a         0.318
+                             Pairs                   2301  c             0.829
+
+                                Classification Table
+
+ Prob              Correct                Incorrect                  Percentages
+Level     Event   Non-Event    Event    Non-Event    Correct  Sensitivity  Specificity   Pos Pred   Neg Pred
+-----     -----   ---------    -----    ---------    -------  -----------  -----------  ---------  ---------
+0.000        39           0       59            0       39.8        100.0          0.0       39.8          .
+0.020        39           3       56            0       42.9        100.0          5.1       41.1      100.0
+0.040        39           6       53            0       45.9        100.0         10.2       42.4      100.0
+0.060        39          10       49            0       50.0        100.0         16.9       44.3      100.0
+0.080        38          16       43            1       55.1         97.4         27.1       46.9       94.1
+0.100        38          17       42            1       56.1         97.4         28.8       47.5       94.4
+0.120        36          19       40            3       56.1         92.3         32.2       47.4       86.4
+0.140        35          21       38            4       57.1         89.7         35.6       47.9       84.0
+0.160        35          23       36            4       59.2         89.7         39.0       49.3       85.2
+0.180        34          27       32            5       62.2         87.2         45.8       51.5       84.4
+0.200        34          29       30            5       64.3         87.2         49.2       53.1       85.3
+0.220        34          30       29            5       65.3         87.2         50.8       54.0       85.7
+0.240        32          30       29            7       63.3         82.1         50.8       52.5       81.1
+0.260        31          31       28            8       63.3         79.5         52.5       52.5       79.5
+0.280        31          34       25            8       66.3         79.5         57.6       55.4       81.0
+0.300        30          37       22            9       68.4         76.9         62.7       57.7       80.4
+0.320        29          38       21           10       68.4         74.4         64.4       58.0       79.2
+0.340        29          40       19           10       70.4         74.4         67.8       60.4       80.0
+0.360        28          40       19           11       69.4         71.8         67.8       59.6       78.4
+0.380        28          40       19           11       69.4         71.8         67.8       59.6       78.4
+0.400        28          40       19           11       69.4         71.8         67.8       59.6       78.4
+0.420        28          41       18           11       70.4         71.8         69.5       60.9       78.8
+0.440        27          42       17           12       70.4         69.2         71.2       61.4       77.8
+0.460        27          44       15           12       72.4         69.2         74.6       64.3       78.6
+0.480        26          44       15           13       71.4         66.7         74.6       63.4       77.2
+0.500        23          44       15           16       68.4         59.0         74.6       60.5       73.3
+0.520        23          45       14           16       69.4         59.0         76.3       62.2       73.8
+0.540        22          45       14           17       68.4         56.4         76.3       61.1       72.6
+0.560        20          45       14           19       66.3         51.3         76.3       58.8       70.3
+0.580        20          47       12           19       68.4         51.3         79.7       62.5       71.2
+0.600        19          50        9           20       70.4         48.7         84.7       67.9       71.4
+0.620        17          55        4           22       73.5         43.6         93.2       81.0       71.4
+0.640        16          55        4           23       72.4         41.0         93.2       80.0       70.5
+0.660        15          55        4           24       71.4         38.5         93.2       78.9       69.6
+0.680        13          55        4           26       69.4         33.3         93.2       76.5       67.9
+0.700        13          55        4           26       69.4         33.3         93.2       76.5       67.9
+0.720        12          55        4           27       68.4         30.8         93.2       75.0       67.1
+0.740        12          56        3           27       69.4         30.8         94.9       80.0       67.5
+0.760        11          56        3           28       68.4         28.2         94.9       78.6       66.7
+0.780        10          56        3           29       67.3         25.6         94.9       76.9       65.9
+0.800         8          56        3           31       65.3         20.5         94.9       72.7       64.4
+0.820         6          57        2           33       64.3         15.4         96.6       75.0       63.3
+0.840         5          57        2           34       63.3         12.8         96.6       71.4       62.6
+0.860         4          57        2           35       62.2         10.3         96.6       66.7       62.0
+0.880         4          57        2           35       62.2         10.3         96.6       66.7       62.0
+0.900         3          58        1           36       62.2          7.7         98.3       75.0       61.7
+0.920         1          58        1           38       60.2          2.6         98.3       50.0       60.4
+0.940         1          59        0           38       61.2          2.6        100.0      100.0       60.8
+0.960         1          59        0           38       61.2          2.6        100.0      100.0       60.8
+0.980         0          59        0           39       60.2          0.0        100.0          .       60.2
+

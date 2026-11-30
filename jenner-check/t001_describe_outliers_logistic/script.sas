@@ -1,0 +1,41 @@
+
+data new_bc;
+ set Work.wisc;
+ if diagnosis ="M" then diag_ind=1;else diag_ind=0;
+  run;
+  /* descriptive analysys :
+  so we start out with a data set that has 63% B case and rest M case*/
+proc freq data=new_bc;
+     table diagnosis;
+	 run;
+	 /* univariate analysis descriptive */
+proc means data = new_bc;
+run;
+title 'scatter plot for area_se as independant and id as dependant value because our proc means gave usa hint of outliers
+in area_se';
+run;
+/*scatter plot for outlier */
+proc sgplot data = new_bc;
+scatter x=id y=area_se/MARKERCHAR=area_se;
+run;
+/* removing outliers */
+data final_bc;
+ set Work.new_bc;
+ if area_se = 542.2 then delete;
+ if area_se = 525.6 then delete;
+  run;
+title 'again checking the basic stats after outliers removed';
+run;
+proc means data = final_bc;
+run;
+/* logistic reg with all variables */
+title 'Checking all variables logistic regression';
+run;
+proc logistic data = final_bc Plots = all descending  ;
+  model diag_ind = texture_mean perimeter_mean area_mean smoothness_mean compactness_mean compactness_mean 
+     concave_points_mean symmetry_mean fractal_dimension_mean radius_se texture_se perimeter_se area_se smoothness_se 
+     compactness_se concavity_se concave_points_se symmetry_se fractal_dimension_se radius_worst texture_worst 
+     perimeter_worst area_worst smoothness_worst compactness_worst concavity_worst 
+     concave_points_worst symmetry_worst fractal_dimension_worst /ctable;
+	 run;
+

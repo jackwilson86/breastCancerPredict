@@ -1,0 +1,102 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* small made-up sample in the shape of the Wisconsin diagnostic file the script reads from Work.wisc */
+5          data wisc;
+6            input id diagnosis $ radius_mean texture_mean perimeter_mean area_mean smoothness_mean compactness_mean concavity_mean concave_points_mean symmetry_mean fractal_dimension_mean radius_se texture_se perimeter_se area_se smoothness_se compactness_se concavity_se concave_points_se symmetry_se fractal_dimension_se radius_worst texture_worst perimeter_worst area_worst smoothness_worst compactness_worst concavity_worst concave_points_worst symmetry_worst fractal_dimension_worst;
+7            datalines;
+108        ;
+109        run;
+NOTE: DATA WORK.WISC
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set WORK.WISC has 100 observations and 32 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+110
+111
+112        data new_bc;
+113         set Work.wisc;
+114         if diagnosis ="M" then diag_ind=1;else diag_ind=0;
+115          run;
+NOTE: DATA WORK.NEW_BC
+
+
+NOTE: There were 100 observations read from the data set WORK.WISC.
+NOTE: The data set WORK.NEW_BC has 100 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+116          /* descriptive analysys :
+117          so we start out with a data set that has 63% B case and rest M case*/
+118        proc freq data=new_bc;
+119             table diagnosis;
+120        	 run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+121        	 /* univariate analysis descriptive */
+122        proc means data = new_bc;
+123        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+124        title 'scatter plot for area_se as independant and id as dependant value because our proc means gave usa hint of outliers
+125        in area_se';
+126        run;
+127        /*scatter plot for outlier */
+128        proc sgplot data = new_bc;
+129        scatter x=id y=area_se/MARKERCHAR=area_se;
+130        run;
+NOTE: PROC SGPLOT data=WORK.NEW_BC
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+131        /* removing outliers */
+132        data final_bc;
+133         set Work.new_bc;
+134         if area_se = 542.2 then delete;
+135         if area_se = 525.6 then delete;
+136          run;
+NOTE: DATA WORK.FINAL_BC
+
+
+NOTE: There were 100 observations read from the data set WORK.NEW_BC.
+NOTE: The data set WORK.FINAL_BC has 98 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+137        title 'again checking the basic stats after outliers removed';
+138        run;
+139        proc means data = final_bc;
+140        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+141        /* logistic reg with all variables */
+142        title 'Checking all variables logistic regression';
+143        run;
+144        proc logistic data = final_bc Plots = all descending  ;
+145          model diag_ind = texture_mean perimeter_mean area_mean smoothness_mean compactness_mean compactness_mean
+146             concave_points_mean symmetry_mean fractal_dimension_mean radius_se texture_se perimeter_se area_se smoothness_se
+147             compactness_se concavity_se concave_points_se symmetry_se fractal_dimension_se radius_worst texture_worst
+148             perimeter_worst area_worst smoothness_worst compactness_worst concavity_worst
+149             concave_points_worst symmetry_worst fractal_dimension_worst /ctable;
+150        	 run;
+UserWarning: Tight layout not applied. The left and right margins cannot be made large enough to accommodate all Axes decorations.
+NOTE: PROC LOGISTIC data=WORK.FINAL_BC
+
+NOTE: ODS plot written: ./ods_output/logistic_orplot.svg
+NOTE: ODS plot written: ./ods_output/logistic_roccurve.svg
+NOTE: ODS plot written: ./ods_output/logistic_influenceplots.svg
+NOTE: ODS plot written: ./ods_output/logistic_influenceplots1.svg
+NOTE: ODS plot written: ./ods_output/logistic_dfbetasplot.svg
+NOTE: ODS plot written: ./ods_output/logistic_dfbetasplot1.svg
+NOTE: ODS plot written: ./ods_output/logistic_dfbetasplot2.svg
+NOTE: ODS plot written: ./ods_output/logistic_dfbetasplot3.svg
+NOTE: ODS plot written: ./ods_output/logistic_leverageplots.svg
+NOTE: ODS plot written: ./ods_output/logistic_phatplots.svg
+NOTE: ODS plot written: ./ods_output/logistic_dpcplot.svg
+NOTE: ODS plot written: ./ods_output/logistic_calibrationplot.svg
+NOTE: ODS plot written: ./ods_output/logistic_effectplot.svg
+NOTE: PROC LOGISTIC ODS Graphics generated.
+151
